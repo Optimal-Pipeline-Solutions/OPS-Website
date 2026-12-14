@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13 02:35",
+  "generated": "2026-12-14 02:35",
   "project": "OPS Website",
   "version": null,
   "file_count": {
@@ -9,10 +9,10 @@
   "files": {
     "scripts/disable_golf.py": "165f88d129c5be7da0f8463520072cf1",
     "scripts/sync_golf.py": "53bdb23e7f7c318500005f101b1e37ee",
-    ".codebase_map.json": "fa68d1d893bdba8de5cc37e57719f122",
+    ".codebase_map.json": "cfcb2a650add32616393abbeac10456c",
     "Alarm_Rationalization_One_Pager.html": "1dccc60c1f4c04dae9c098a39f4aa548",
     "Alarm_Rationalization_Product_Overview.html": "ea8280ec691dd82531d90fe903193260",
-    "CODEBASE_MAP.md": "111016373c2e9d3fe92f3900b69894ce",
+    "CODEBASE_MAP.md": "c619572ff8bb27c01d64448c06ac495a",
     "OPS Automation Capabilities.html": "fe12e66e904408536dbfaffc73b6f79c",
     "OPS Automation Services Overview.html": "3656cb09fd6b235f1e23ad741728c25b",
     "OPS Capabilities - Plains All American.html": "3ae142de8d22b9967c9e0ca6a5e1f622",
