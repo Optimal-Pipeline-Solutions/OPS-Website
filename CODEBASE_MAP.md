@@ -1,5 +1,5 @@
 # CODEBASE MAP — OPS Website
-*Generated: 2026-12-19 02:36*
+*Generated: 2026-12-20 02:36*
 
 > AI navigation index. Run `python ~/.claude/tools/map_project.py` to regenerate.
 
@@ -709,6 +709,11 @@ OPS Website/
 │   │   ├── graph.json
 │   │   ├── GRAPH_REPORT.md
 │   │   └── manifest.json
+│   ├── 2026-12-20
+│   │   ├── .graphify_labels.json
+│   │   ├── graph.json
+│   │   ├── GRAPH_REPORT.md
+│   │   └── manifest.json
 │   ├── cache
 │   │   ├── ast
 │   │   │   └── v0.9.92-s17-g97e5a2916848
@@ -790,6 +795,7 @@ OPS Website/
 │   │   │       ├── b428fa3a1cebd40be9b225c977be0dfbadcd1ad2af82f30d94e461c8c8d0156a.json
 │   │   │       ├── b49661a080766bddb21756f5cbfd378ff5103b4170369708a62854819841d64f.json
 │   │   │       ├── bb1d207935119f5181743816ba818e8b915611081ac45349c40a3d37e8839497.json
+│   │   │       ├── bbdee175350e0cb8ee8e9a449e8708a8439ddd9391c0947bba5c0d9c79dff6c3.json
 │   │   │       ├── bc2e5cc0568de1739283d6bb2c43cc857f7b6b133771d83be78b2b0ac72402f9.json
 │   │   │       ├── be5700c8def8de2742d8b4145bd0b2906c9389611bd7855433767697fab0e090.json
 │   │   │       ├── be9c7604ed2b3412e48363f6f0c94e9f6833c147b88281498aff90e7ccfee58d.json
@@ -804,6 +810,7 @@ OPS Website/
 │   │   │       ├── cf01b7c96a966213271ab573e62ba98252efdc22e1fe12ed7723f94108f1c1ba.json
 │   │   │       ├── d014dcc57d525e7d385f0756bd064a8a425c103a8ab8dc16ddee74ecc575b90a.json
 │   │   │       ├── d0afcf94d601e7180ecd8fc3fc9f2141fdc132859402f396615b0e06e477ff6c.json
+│   │   │       ├── d0f2403dae5a56ffe3b1dd060a0e88460ab41d419098b69f76792bd4c3c7395e.json
 │   │   │       ├── d3f4a92826f9010d472e98f79c8a17e8d7b05f28fa59fdea10f51a6c9d70d8a2.json
 │   │   │       ├── d5744f8499ba05d0753563bd26ffd6dc4292a5127bc084969a1c1ad3a82534e9.json
 │   │   │       ├── d8c22a833638d1db95bd40e0a6c9e25c0f53dbf71764cf84c4dfe221f3bf093d.json
@@ -1500,6 +1507,10 @@ OPS Website/
 | `graphify-out/2026-12-19/graph.json` | JSON |
 | `graphify-out/2026-12-19/GRAPH_REPORT.md` | MD |
 | `graphify-out/2026-12-19/manifest.json` | JSON |
+| `graphify-out/2026-12-20/.graphify_labels.json` | JSON |
+| `graphify-out/2026-12-20/graph.json` | JSON |
+| `graphify-out/2026-12-20/GRAPH_REPORT.md` | MD |
+| `graphify-out/2026-12-20/manifest.json` | JSON |
 | `graphify-out/cache/2e5231ff223fff64f413a5de1b4b766a615b55dcce42249ed873d8ad39a5b884.json` | JSON |
 | `graphify-out/cache/8aea07ce9b90221548afa07e0b310d41fc1fc2924448e43282942e02bcfb8e20.json` | JSON |
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/00a2440f26b0a358411c9c89abfaa293a8c8eea5bf4004542f0c1ee2a4b7ab1f.json` | JSON |
@@ -1580,6 +1591,7 @@ OPS Website/
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/b428fa3a1cebd40be9b225c977be0dfbadcd1ad2af82f30d94e461c8c8d0156a.json` | JSON |
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/b49661a080766bddb21756f5cbfd378ff5103b4170369708a62854819841d64f.json` | JSON |
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/bb1d207935119f5181743816ba818e8b915611081ac45349c40a3d37e8839497.json` | JSON |
+| `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/bbdee175350e0cb8ee8e9a449e8708a8439ddd9391c0947bba5c0d9c79dff6c3.json` | JSON |
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/bc2e5cc0568de1739283d6bb2c43cc857f7b6b133771d83be78b2b0ac72402f9.json` | JSON |
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/be5700c8def8de2742d8b4145bd0b2906c9389611bd7855433767697fab0e090.json` | JSON |
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/be9c7604ed2b3412e48363f6f0c94e9f6833c147b88281498aff90e7ccfee58d.json` | JSON |
@@ -1594,6 +1606,7 @@ OPS Website/
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/cf01b7c96a966213271ab573e62ba98252efdc22e1fe12ed7723f94108f1c1ba.json` | JSON |
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/d014dcc57d525e7d385f0756bd064a8a425c103a8ab8dc16ddee74ecc575b90a.json` | JSON |
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/d0afcf94d601e7180ecd8fc3fc9f2141fdc132859402f396615b0e06e477ff6c.json` | JSON |
+| `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/d0f2403dae5a56ffe3b1dd060a0e88460ab41d419098b69f76792bd4c3c7395e.json` | JSON |
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/d3f4a92826f9010d472e98f79c8a17e8d7b05f28fa59fdea10f51a6c9d70d8a2.json` | JSON |
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/d5744f8499ba05d0753563bd26ffd6dc4292a5127bc084969a1c1ad3a82534e9.json` | JSON |
 | `graphify-out/cache/ast/v0.9.92-s17-g97e5a2916848/d8c22a833638d1db95bd40e0a6c9e25c0f53dbf71764cf84c4dfe221f3bf093d.json` | JSON |
