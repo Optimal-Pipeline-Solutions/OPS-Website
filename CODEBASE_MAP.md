@@ -916,7 +916,6 @@ OPS Website/
 ├── index.html
 ├── OPS Automation Capabilities.html
 ├── OPS Automation Services Overview.html
-├── OPS Capabilities - Plains All American.html
 ├── OPS Control Room Capabilities.html
 ├── OPS Control Room Services Overview.html
 ├── README.md
@@ -1685,7 +1684,6 @@ OPS Website/
 | `js/main.js` | JS |
 | `OPS Automation Capabilities.html` | HTML |
 | `OPS Automation Services Overview.html` | HTML |
-| `OPS Capabilities - Plains All American.html` | HTML |
 | `OPS Control Room Capabilities.html` | HTML |
 | `OPS Control Room Services Overview.html` | HTML |
 | `Plans/Site_Upgrade_Concept.html` | HTML |
